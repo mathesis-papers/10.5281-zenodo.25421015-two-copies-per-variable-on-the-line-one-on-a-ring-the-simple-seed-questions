@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 65958,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e288eadc47b38dcae185cff17d7f1bb400289e9f3c6e728ad58b47c042d32268",
+      "sha256": "e288eadc47b38dcae185cff17d7f1bb400289e9f3c6e728ad58b47c042d32268"
+    },
+    "source": {
+      "bytes": 6755,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "c74e08c0e31f5fd1bb8da5be255163bd4e347aca4801834911cf9aa94128a1f4",
+      "sha256": "c74e08c0e31f5fd1bb8da5be255163bd4e347aca4801834911cf9aa94128a1f4"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Castronuovo, Dennunzio and Margara's Questions 5.6 and 5.9 (Section 5, p. 24 of arXiv:2610.34096v1) affirmatively with a four-input rule whose alternating order limits a simple two-variable seed on the line to ten Boolean functions. This bound is sharp. All sixteen functions occur by time five with two copies of each variable on the line or one on a five-cell ring.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "96114109a5c38e6ee674fb8f952d80b5fd2627cf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/96114109a5c38e6ee674fb8f952d80b5fd2627cf/D5/S3/StatisticalMechanics/CellularAutomata/CastronuovoSeeds.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 65958,
+      "sha256": "e288eadc47b38dcae185cff17d7f1bb400289e9f3c6e728ad58b47c042d32268",
+      "url": "/api/v1/collected-papers/castronuovo-dennunzio-margara-2026-question-5-6/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T15:29:52.970715375Z",
+    "record": "castronuovo-dennunzio-margara-2026-question-5-6",
+    "repository_name": "10.5281-zenodo.25421015-two-copies-per-variable-on-the-line-one-on-a-ring-the-simple-seed-questions",
+    "source": {
+      "bytes": 6755,
+      "sha256": "c74e08c0e31f5fd1bb8da5be255163bd4e347aca4801834911cf9aa94128a1f4",
+      "url": "/api/v1/collected-papers/castronuovo-dennunzio-margara-2026-question-5-6/files/source?version=2"
+    },
+    "title": "Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T15:29:52.970715375Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "castronuovo-dennunzio-margara-2026-question-5-6"
+  }
+}

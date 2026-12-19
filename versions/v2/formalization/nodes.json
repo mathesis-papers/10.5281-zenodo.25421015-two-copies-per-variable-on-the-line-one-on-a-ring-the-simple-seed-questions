@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:castronuovo-dennunzio-margara-2026-question-5-6:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "96114109a5c38e6ee674fb8f952d80b5fd2627cf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/96114109a5c38e6ee674fb8f952d80b5fd2627cf/D5/S3/StatisticalMechanics/CellularAutomata/CastronuovoSeeds.lean"
+      },
+      "lineage": "collected:castronuovo-dennunzio-margara-2026-question-5-6:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "castronuovo-dennunzio-margara-2026-question-5-6",
+      "scope": "in_scope",
+      "statement": "For $\\varphi$ and every $k\\ge2$, a complete line seed must contain\neach projection at both even and odd sites. The same holds on every\neven ring. For $k=2$, writing $x,y$ for the projections, the following\nseeds are complete by time five.\n\\[\n \\underbrace{1xy001xy001001}_{\\text{line, zero background}}\n \\qquad\\text{and}\\qquad\n \\underbrace{xy001}_{\\text{ring of size five}}.\n\\]\nHence $\\varphi$ is $2$-universal and strongly cyclically $2$-universal\nbut fails strong $2$-universality on the line.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara",
+      "toolchain": null,
+      "version": 2,
+      "work": "castronuovo-dennunzio-margara-2026-question-5-6"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:castronuovo-dennunzio-margara-2026-question-5-6:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "96114109a5c38e6ee674fb8f952d80b5fd2627cf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/96114109a5c38e6ee674fb8f952d80b5fd2627cf/D5/S3/StatisticalMechanics/CellularAutomata/CastronuovoSeeds.lean"
+      },
+      "lineage": "collected:castronuovo-dennunzio-margara-2026-question-5-6:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "castronuovo-dennunzio-margara-2026-question-5-6",
+      "scope": "in_scope",
+      "statement": "For $k=2$ a simple seed on the line or on an even ring realizes at most\nten functions. On the line this maximum is attained both when the two\nprojections have the same parity and when they have opposite parities.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara",
+      "toolchain": null,
+      "version": 2,
+      "work": "castronuovo-dennunzio-margara-2026-question-5-6"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:castronuovo-dennunzio-margara-2026-question-5-6:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "96114109a5c38e6ee674fb8f952d80b5fd2627cf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/96114109a5c38e6ee674fb8f952d80b5fd2627cf/D5/S3/StatisticalMechanics/CellularAutomata/CastronuovoSeeds.lean"
+      },
+      "lineage": "collected:castronuovo-dennunzio-margara-2026-question-5-6:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "castronuovo-dennunzio-margara-2026-question-5-6",
+      "scope": "in_scope",
+      "statement": "For $\\varphi$ there is an incomplete simple line seed whose four\nevaluated configurations stay pairwise distinct at every time, even\nthough $\\varphi$ with constants is functionally complete.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara",
+      "toolchain": null,
+      "version": 2,
+      "work": "castronuovo-dennunzio-margara-2026-question-5-6"
+    }
+  ]
+}
