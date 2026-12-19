@@ -5,13 +5,15 @@
 We answer Castronuovo, Dennunzio and Margara's Questions 5.6 and 5.9 (Section 5, p. 24 of arXiv:2610.34096v1) affirmatively with a four-input rule whose alternating order limits a simple two-variable seed on the line to ten Boolean functions. This bound is sharp. All sixteen functions occur by time five with two copies of each variable on the line or one on a five-cell ring.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25421016](https://doi.org/10.5281/zenodo.25421016)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25421015](https://doi.org/10.5281/zenodo.25421015)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [castronuovo-dennunzio-margara-2026-question-5-6](https://mathesis-omega-research.apps.chrono-ai.fun/papers/castronuovo-dennunzio-margara-2026-question-5-6?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/castronuovo-dennunzio-margara-2026-question-5-6?version=2
+Haobo Ma, Wenlin Zhang (2026). Two copies per variable on the line, one on a ring. The simple seed questions of Castronuovo, Dennunzio and Margara. Mathesis, version 2. https://doi.org/10.5281/zenodo.25421016
 
 ## Statement progress
 
